@@ -1,0 +1,1 @@
+The following graphic illustrates how data flows when a revIgniter web app uses the ASYNergy framework.
