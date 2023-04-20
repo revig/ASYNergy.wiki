@@ -1,1 +1,2 @@
-The following graphic illustrates how data flows when a revIgniter web app uses the ASYNergy framework.
+The following graphic illustrates how data flows when a revIgniter web app uses the ASYNergy framework.  
+[[https://github.com/revig/revigniter/blob/develop/userGuide/images/asynergyflowchartGH.png|alt=ASYNergy Flow Chart]]
