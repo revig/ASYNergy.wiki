@@ -1,0 +1,1 @@
+The whole interaction of ASYNergy and revIgniter is based on ASYNergy element attributes/name-value pairs.
