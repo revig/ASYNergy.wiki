@@ -90,3 +90,4 @@ command name
   rigAsynRespond "{{name}}"
 end name
 ```
+That's it, it's that simple to demonstrate the intercation between revIgniter and ASYNergy.
