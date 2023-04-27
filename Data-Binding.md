@@ -1,0 +1,1 @@
+ASYNergy can "bind" (or "synchronize") the current value of some HTML element (identified by an ASYNergy directive) with HTML enclosed by the "mutable" element's tags.
