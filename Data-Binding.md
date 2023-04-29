@@ -1,5 +1,7 @@
 [Debouncing Input](#debouncing-input)  
+
 [Lazy Updating](#lazy-updating)  
+
 [Deferred Updating](#deferred-updating)  
 
 ---
