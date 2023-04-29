@@ -1,9 +1,15 @@
+[Debouncing Input](#debouncing-input)  
+[Lazy Updating](#lazy-updating)  
+[Deferred Updating](#deferred-updating)  
+
+---
+
 ASYNergy can "bind" (or "synchronize") the current value of some HTML element (identified by an ASYNergy directive) with HTML enclosed by the "mutable" element's tags.  
 
 **Example**  
 The markup to be included in the view:  
 
-```
+```html
 <div>
 	<input asyn:model="message" type="text">
 	<h1 asyn:mutable="message"></h1>
@@ -38,7 +44,9 @@ Common elements to use `asyn:model` on include:
 
 If you wish to override this default (or add it to a non-text input), ASYNergy offers a "debounce" modifier. If you want to apply a half-second debounce to an input, you would include the modifier like so:  
 
-`<input asyn:model.debounce.500ms="name" type="text">`
+```html
+<input asyn:model.debounce.500ms="name" type="text">
+```
 
 ## Lazy Updating
 
@@ -46,7 +54,9 @@ By default, ASYNergy sends a request to the server after every input event (or c
 
 In those cases, use the lazy directive modifier to listen for the native change event.  
 
-`<input asyn:model.lazy="message" type="text">`
+```html
+<input asyn:model.lazy="message" type="text">
+```
 
 Now, the related "mutable" element will only be updated when the user clicks away from the input field.  
 
@@ -56,7 +66,7 @@ ASYNergy has a .defer modifier that batches data updates with the next network r
 
 For example, given the following markup:  
 
-```
+```html
 <input asyn:model.defer="query" type="text">
 <button asyn:click="query">Search</button>
 ```

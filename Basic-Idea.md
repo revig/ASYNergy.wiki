@@ -14,13 +14,13 @@ So far the idea, it follows a very simple example of the concept outlined above.
 **The View**  
 Let's have a look at the relevant HTML elements of the revIgniter view file which we call "asynTestView".  
 
-```
+```html
 <input type="text">
 <p>Hello <span></span></p>
 ```
 Now let's add the directives:
 
-```
+```html
 <input asyn:model="name" type="text">
 <p>Hello <span asyn:mutable="name"></span></p>
 ```
@@ -33,7 +33,7 @@ Of course, we still need to include the ASYNergy script. We add the following li
 
 The entire HTML markup should look like this:  
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
   <head>
