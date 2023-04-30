@@ -22,6 +22,10 @@ Actually there is another variable that points to a stylesheet that should be ad
 
 `[[gData["asynergyStyles"] ]]`  
 
+In revIgniter you just need to load the ASYNergy library like:  
+
+`rigLoaderLoadLibrary "ASYNergy"`  
+
 
 That's it! That's all you need to start using ASYNergy.  
 

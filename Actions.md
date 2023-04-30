@@ -2,6 +2,10 @@
 
 [Passing Action Parameters](#Passing-action-parameters)  
 
+[Event Modifiers](#event-modifiers)  
+
+[Keydown Modifiers](#keydown-modifiers)  
+
 ---
 
 ## Introduction
@@ -52,3 +56,42 @@ Following a few examples of each in HTML:
 Like the above example using `asyn:submit.prevent` directly at the form opening tag will generate "readonly" properties for all HTML elements inside the form during the requests.  
 
 ## Passing Action Parameters
+
+You can pass extra parameters into an ASYNergy action directly in the expression like so:  
+
+```html
+<button asyn:click="resetName('Jane','John')">Reset Name</button>
+```
+
+In revIgniter these parameters can be accessed using the `rigAsynParams()` function which returns an array like:  
+
+`put rigAsynParams() into tParamsA`  
+
+## Event Modifiers
+
+Like you saw in the keydown example, ASYNergy directives sometimes offer "modifiers" to add extra functionality to an event. Below are the available modifiers that can be used with any event.  
+
+|Modifier      |Description                                        |
+|:-------------|:--------------------------------------------------|
+|prevent       |Equivalent of `event.preventDefault()`             |
+|debounce.150ms|Adds an Xms debounce to the handling of the action.|
+
+## Keydown Modifiers
+
+To listen for specific keys on keydown events, you can pass the name of the key as a modifier. You can directly use any valid key names exposed via [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values) as modifiers by converting them to kebab-case.  
+
+Following a list of some common keys you may need:  
+
+|Native Browser Event|ASYNergy Modifier|
+|:-------------------|:----------------|
+|Backspace           |backspace        |
+|Escape              |escape           |
+|Tab                 |tab              |
+|ArrowRight          |arrow-right      |
+
+
+```html
+<input asyn:keydown.page-down="foo">
+```
+
+In the above example, the handler will only be called if `event.key` is equal to 'PageDown'.  
