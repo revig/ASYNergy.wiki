@@ -1,4 +1,4 @@
-The whole interaction of ASYNergy and revIgniter is based on ASYNergy element attributes/name-value pairs called directives. All directives have an `asyn:` prefix.  
+The whole interaction of ASYNergy and revIgniter is based on ASYNergy element attributes/name-value pairs called directives. All directives have an `asyn:` prefix. The common format for all of them is: `asyn:[dispatched browser event]="[handler to call]"`  
 
 In its simplest form, there is at least one element defined as "mutable" by an `asyn:mutable` attribute and an element defined as "model" by an `asyn:model` attribute that acts as trigger for AJAX requests.  "model" elements and "mutable" elements are related if their ASYNergy attribute values are equal. Such a value serves as the name of the revIgniter handler that will be called on request.  
 
