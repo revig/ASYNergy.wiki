@@ -94,4 +94,4 @@ Following a list of some common keys you may need:
 <input asyn:keydown.page-down="foo">
 ```
 
-In the above example, the handler will only be called if `event.key` is equal to 'PageDown'.  
+In the above example, the handler foo will only be called if `event.key` is equal to 'PageDown'.  

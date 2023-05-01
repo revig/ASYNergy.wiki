@@ -3,5 +3,5 @@ ASYNergy USER GUIDE
 * [ASYNergy Flow Chart](ASYNergy-Flow-Chart)
 * [Basic Idea](Basic-Idea)
 * [The Essentials](The-Essentials)
-* [Data Binding](Data-Binding)
-* [Actions](Actions)
+  - [Data Binding](Data-Binding)
+  - [Actions](Actions)
