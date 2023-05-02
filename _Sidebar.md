@@ -5,3 +5,4 @@ ASYNergy USER GUIDE
 * [The Essentials](The-Essentials)
   - [Data Binding](Data-Binding)
   - [Actions](Actions)
+  - [Global JavaScript Events](Global-JavaScript-Events)
