@@ -1,4 +1,4 @@
-[Passing (Model/Action) Parameters](#passing-model-action-Parameters)  
+[Passing (Model/Action) Parameters](#passing-modelaction-Parameters)  
 
 [Passing a (Model) Value](#passing-a-model-value)  
 
