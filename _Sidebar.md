@@ -1,7 +1,7 @@
 ASYNergy USER GUIDE
 * [Home](./)
-* [ASYNergy Flow Chart](ASYNergy-Flow-Chart)
 * [Basic Idea](Basic-Idea)
+* [ASYNergy Flow Chart](ASYNergy-Flow-Chart)
 * [The Essentials](The-Essentials)
   - [Data Binding](Data-Binding)
   - [Actions](Actions)
