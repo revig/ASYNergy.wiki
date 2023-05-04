@@ -1,6 +1,6 @@
-[Passing (Model/Action) Parameters](#passing-(model/action)-Parameters)  
+[Passing (Model/Action) Parameters](#passing-model/action-Parameters)  
 
-[Passing a (Model) Value](#passing-a-(model)-value)  
+[Passing a (Model) Value](#passing-a-model-value)  
 
 ---
 
