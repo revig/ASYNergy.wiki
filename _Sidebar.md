@@ -6,3 +6,4 @@ ASYNergy USER GUIDE
   - [Data Binding](Data-Binding)
   - [Actions](Actions)
   - [Global JavaScript Events](Global-JavaScript-Events)
+  - [JavaScript Hooks](JavaScript-Hooks)
