@@ -1,4 +1,4 @@
-[Passing (Model/Action) Parameters](#passing-model\/action-Parameters)  
+[Passing (Model, Action) Parameters](#passing-model,-action-Parameters)  
 
 [Passing a (Model) Value](#passing-a-model-value)  
 
@@ -30,7 +30,7 @@ command foo
 end foo
 ```
 
-## Passing (Model/Action) Parameters
+## Passing (Model, Action) Parameters
 
 You can send parameters with an event emission.  
 
