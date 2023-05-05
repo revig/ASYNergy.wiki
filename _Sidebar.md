@@ -7,3 +7,4 @@ ASYNergy USER GUIDE
   - [Actions](Actions)
   - [Global JavaScript Events](Global-JavaScript-Events)
   - [JavaScript Hooks](JavaScript-Hooks)
+  - [Polling](Polling)
