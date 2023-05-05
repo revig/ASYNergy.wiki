@@ -4,6 +4,8 @@
 
 [Deferred Updating](#deferred-updating)  
 
+[Deferred Updating of Multiple Elements](#deferred-updating-of-multiple-elements)
+
 ---
 
 ASYNergy can "bind" (or "synchronize") the current value of some HTML element (identified by an ASYNergy directive) with HTML enclosed by the "mutable" element's tags.  
@@ -78,3 +80,16 @@ As the user types into the `<input>` field, no network requests will be sent. Ev
 When the user presses "Search", ASYNergy will send ONE network request that contains both the new "query" state, AND the revIgniter handler "search" to be called.  
 
 This can drastically cut down on network usage when it's not needed.  
+
+## Deferred Updating of Multiple Elements
+
+If there are multiple deferred "models" you must add an identifier `.<myIdentifier>` to the ASYNergy attribute value:  
+
+
+```html
+<input asyn:model.defer="query.searchtermA" type="text">
+<input asyn:model.defer="query.searchtermB" type="text">
+<button asyn:click="query">Search</button>
+```
+
+
