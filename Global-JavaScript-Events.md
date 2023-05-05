@@ -92,5 +92,16 @@ command name
 end name
 ```
 
+There is a fourth event parameter. Its argument is a Boolean value used for checkboxes or radio buttons that have the corresponding ASYNergy attribute value.  
+
+
+```javascript
+<script>
+
+	ASYNergy.emit('name', '', 'Jane Doe', true);
+
+</script>
+```	
+
 
 
