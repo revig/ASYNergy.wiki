@@ -15,24 +15,28 @@ ASYNergy allows Javascript to be executed on certain events.
 
     document.addEventListener("DOMContentLoaded", () => {
 
-        ASYNergy.hook('message.sent', (el, agent) => {
-          console.log("hook message.sent", el, agent);
+        ASYNergy.hook('message.sent', (agent) => {
+          console.log("hook message.sent", agent);
         });
 
         ASYNergy.hook('element.updating', () => {
           console.log("hook element.updating");
         });
 
-        ASYNergy.hook('element.updated', (el) => {
-          console.log("hook element.updated", el);
+        ASYNergy.hook('element.updated', (mutableEl) => {
+          console.log("hook element.updated", mutableEl);
         });
 
-        ASYNergy.hook('message.processed', (el, agent) => {
-          console.log("hook message.processed", el, agent);
+        ASYNergy.hook('message.processed', (mutableEl, agent) => {
+          console.log("hook message.processed", mutableEl, agent);
         });
 
     });
 
 </script>
 ```
+
+The argument of the function parameter named "agent" is the "model" element object including additional properties like asynPayload, actionType, agentID etc.  
+
+The argument of the function parameter named "mutableEl" is the "mutable" element object.  
 
