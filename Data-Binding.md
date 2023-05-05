@@ -4,7 +4,7 @@
 
 [Deferred Updating](#deferred-updating)  
 
-[Deferred Updating of Multiple Elements](#deferred-updating-of-multiple-elements)
+[Deferred Updating Using Multiple Models](#deferred-updating-using-multiple-models)
 
 ---
 
@@ -81,7 +81,7 @@ When the user presses "Search", ASYNergy will send ONE network request that cont
 
 This can drastically cut down on network usage when it's not needed.  
 
-## Deferred Updating of Multiple Elements
+## Deferred Updating Using Multiple Models
 
 If there are multiple deferred "models" you must add an identifier `.<myIdentifier>` to the ASYNergy attribute value:  
 
@@ -92,4 +92,18 @@ If there are multiple deferred "models" you must add an identifier `.<myIdentifi
 <button asyn:click="query">Search</button>
 ```
 
+In your revIgniter controller use the identifier enclosed in double curly braces as response data:  
+
+
+```
+rigAsynRespond "You searched for {{searchtermA}} and {{searchtermB}}"
+```
+
+Or use the ASYNergy library function `rigAsynElemData()` to get the values of the "model" elements:   
+
+```
+put rigAsynElemData("searchtermA") into tSearchTermA
+
+put rigAsynElemData("searchtermB") into tSearchTermB
+```
 
