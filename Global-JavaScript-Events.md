@@ -4,6 +4,8 @@
 
 [Passing a (Model) Value](#passing-a-model-value)  
 
+[Passing Values of Checkboxes or Radio Buttons](#passing-values-of-checkboxes-or-radio-buttons)  
+
 ---
 
 ## Introduction
@@ -97,6 +99,9 @@ command name
 end name
 ```
 
+## Passing Values of Checkboxes or Radio Buttons
+
+
 There is a fourth event parameter. Its argument is a Boolean value used for checkboxes or radio buttons that have the corresponding ASYNergy attribute value.  
 
 
@@ -104,6 +109,23 @@ There is a fourth event parameter. Its argument is a Boolean value used for chec
 <script>
 
 	ASYNergy.emit('name', '', 'Jane Doe', true);
+
+</script>
+```	
+
+To identify a specific radio button use "model" parameters:  
+
+```html
+<input type="radio" name="myRadio" value="1" asyn:model="radio('radioA')"  checked="checked" />
+<input type="radio" name="myRadio" value="2" asyn:model="radio('radioB')"  />
+```
+
+Add this parameter to the emit function:  
+
+```javascript
+<script>
+
+	ASYNergy.emit('radio', 'radioB', '', true);
 
 </script>
 ```	
