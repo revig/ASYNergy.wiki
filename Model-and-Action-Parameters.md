@@ -19,6 +19,8 @@ You can use parameters to specify which "mutable" elements should be addressed. 
 <button asyn:click="foo('bar','baz')">Update two</button>
 ```
 
+The HTML-code above calls the "foo" handler of your controller:  
+
 ```
 command foo
   local tParamsA
@@ -37,6 +39,8 @@ To adress "mutable" elements depending on the values of the ASYNergy attribute p
 ```html
 <button asyn:click="updateAll('foo','test')">Update all</button>
 ```
+
+The HTML-code above calls the "updateAll" handler of your controller:  
 
 ```
 command updateAll
