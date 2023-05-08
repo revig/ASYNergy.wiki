@@ -2,6 +2,8 @@
 
 [Lazy Updating](#lazy-updating)  
 
+[Updating on Blur](#updating-on-blur)  
+
 [Deferred Updating](#deferred-updating)  
 
 [Deferred Updating Using Multiple Models](#deferred-updating-using-multiple-models)
@@ -63,6 +65,14 @@ In those cases, use the lazy directive modifier to listen for the native change 
 ```
 
 Now, the related "mutable" element will only be updated when the user clicks away from the input field.  
+
+## Updating on Blur
+
+To send a request when an input "model" element has lost focus add the "blur" modifier:  
+
+```html
+<input type="text" name="email" asyn:model.blur="email">
+```
 
 ## Deferred Updating
 
