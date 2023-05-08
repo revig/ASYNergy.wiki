@@ -8,5 +8,6 @@ ASYNergy USER GUIDE
   - [Model and Action Parameters](Model-and-Action-Parameters)
   - [Transmission Data](Transmission-Data)
   - [Polling](Polling)
+  - [Calling LC Functions](Calling-LC-Functions)
   - [Global JavaScript Events](Global-JavaScript-Events)
   - [JavaScript Hooks](JavaScript-Hooks)
