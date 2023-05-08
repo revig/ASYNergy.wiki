@@ -9,5 +9,6 @@ ASYNergy USER GUIDE
   - [Transmission Data](Transmission-Data)
   - [Polling](Polling)
   - [Calling LC Functions](Calling-LC-Functions)
+  - [Cross Site Request Forgery Protection](Cross-Site-Request-Forgery-Protection)
   - [Global JavaScript Events](Global-JavaScript-Events)
   - [JavaScript Hooks](JavaScript-Hooks)
