@@ -34,7 +34,7 @@ end foo
 Now the HTML enclosed by tags of "mutable" elements that have an id-attribute value of "bar" or "baz" is subject to change.  
 
 
-To adress "mutable" elements depending on the values of the ASYNergy attribute pass these values as parameters to the fourth parameter of the revIgniter `rigAsynRespond` handler.  
+To adress "mutable" elements depending on the values of their ASYNergy attribute pass these values as parameters to the fourth parameter of the revIgniter `rigAsynRespond` handler.  
 
 ```html
 <button asyn:click="updateAll('foo','test')">Update all</button>
