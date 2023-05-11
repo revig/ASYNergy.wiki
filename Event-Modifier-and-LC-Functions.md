@@ -6,6 +6,8 @@
 
 [Call a LiveCode Function to Modify the User Input](#call-a-liveCode-function-to-modify-the-user-input)  
 
+[Fire the Event from JavaScript](#fire-the-event-from-javascript)  
+
 ---
 
 
@@ -153,3 +155,11 @@ and you see:
 Hello *Jane* **Doe**  
   
 The revIgniter ASYNergy library currently supports 112 LiveCode functions that can be applied. You can find the list of these function names in the revIgniter library ASYNergy.livecodescript.  
+
+## Fire the Event from JavaScript
+
+To send a request using a global JavaScript event use the `ASYNergy.event` method like:  
+
+`ASYNergy.emit('name', '', '*Jane* **Doe**');`  
+
+See chapter [Global JavaScript Events](Global-JavaScript-Events) for more information.  
