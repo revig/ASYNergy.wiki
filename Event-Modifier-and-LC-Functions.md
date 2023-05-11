@@ -1,3 +1,14 @@
+[The Controller](#the-controller)  
+
+[The View](#the-view)  
+
+[Using an Event Modifier](#using-an-event-modifier)  
+
+[Call a LiveCode Function to Modify the User Input](#call-a-liveCode-function-to-modify-the-user-input)  
+
+---
+
+
 This example shows how to use an event modifier and how to call LiveCode functions to modify input data.  
 
 ## The Controller
