@@ -1,0 +1,2 @@
+The examples in this Wiki are kept very simple. More detailed examples can be found in the Tutorials section of the revIgniter User Guide.  
+Please see tutorials <a href="https://revigniter.com/userGuide/tutorials/chat.html">"Simple Chat Application"</a>, "Dynamic Table" and "Registration Form".  

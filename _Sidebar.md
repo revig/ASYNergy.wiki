@@ -12,3 +12,5 @@ ASYNergy USER GUIDE
   - [Cross Site Request Forgery Protection](Cross-Site-Request-Forgery-Protection)
   - [Global JavaScript Events](Global-JavaScript-Events)
   - [JavaScript Hooks](JavaScript-Hooks)
+* [ASYNergy Explained by Means of Examples](ASYNergy-Explained-by-Means-of-Examples)
+  - [Event Modifier and LC Functions](Event-Modifier-and-LC-Functions)
