@@ -160,6 +160,8 @@ The revIgniter ASYNergy library currently supports 112 LiveCode functions that c
 
 To send a request using a global JavaScript event use the `ASYNergy.event` method like:  
 
-`ASYNergy.emit('name', '', '*Jane* **Doe**');`  
+```javascript
+ASYNergy.emit('name', '', '*Jane* **Doe**');
+```  
 
 See chapter [Global JavaScript Events](Global-JavaScript-Events) for more information.  
