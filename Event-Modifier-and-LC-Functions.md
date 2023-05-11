@@ -1,6 +1,6 @@
 This example shows how to use an event modifier and how to call LiveCode functions to modify input data.  
 
-**The Controller**  
+## The Controller
 
 Let's start with the controller, in this case called `asynBinding.lc`.    
 
@@ -28,7 +28,7 @@ end name
 As we are dealing with ASYNergy we need to load the ASYNergy library calling `rigLoaderLoadLibrary "ASYNergy"`.  
 There is one additional handler `name` that sends the value of a "model" with attribute value "name" as response to the client.  
 
-**The View**  
+## The View
   
 Here is the corresponding view, it's name is `asynBindingView.lc`.  
 
@@ -63,7 +63,7 @@ There is one input field with an `asyn:model` directive and there is the corresp
 Now visit your site using a URL similar to this: `mySite.com/index.lc/asynBinding` or use `mySite.com/asynBinding` provided that you removed `index.lc` by using a `.htaccess` file.  
 Type something like "Jane" in the input field. You'll notice that with every keystroke the content of the "mutable" (div) element is updated and synchronized with the input field.  
   
-**Using an Event Modifier**  
+## Using an Event Modifier
   
 Let's say we want the "mutable" element's contents only be synchronized when the user hits `Enter` in the input field. So, we replace the `asyn:model` directive with an `asyn:keydown` directive and add an `.enter` modifier like `asyn:keydown.enter="name"`.  
 
@@ -95,7 +95,7 @@ Let's say we want the "mutable" element's contents only be synchronized when the
 
 Now when you type something in the input field, nothing happens. Only when you press the `Enter` key the content of the "mutable" element is updated.  
   
-**Call a LiveCode Function to Modify the User Input**  
+## Call a LiveCode Function to Modify the User Input
   
 Suppose you want to format the content of the "mutable" element. This can be easily achieved just by adding the appropriate LiveCode function name to the value of the  `asyn:mutable` directive like `asyn:mutable="name.mergMarkdownToXHTML"`.  
 
