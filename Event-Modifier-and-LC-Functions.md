@@ -29,7 +29,7 @@ end asynBinding
 
 
 command index
-	get rigLoadView("asynBindingView")
+  get rigLoadView("asynBindingView")
 end index
 
 

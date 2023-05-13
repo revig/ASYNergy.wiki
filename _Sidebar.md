@@ -14,3 +14,4 @@ ASYNergy USER GUIDE
   - [JavaScript Hooks](JavaScript-Hooks)
 * [ASYNergy Explained by Means of Examples](ASYNergy-Explained-by-Means-of-Examples)
   - [Event Modifier and LC Functions](Event-Modifier-and-LC-Functions)
+  - [Polling for Changes](Polling-for-Changes)
