@@ -2,6 +2,8 @@
 
 [The View](#the-view)  
 
+[Stop or Start from Global JavaScript](#stop-or-start-from-global-javascript)  
+
 
 ---
 
@@ -67,3 +69,9 @@ Name the view file `asynPollingView.lc` and add the following HTML code:
 The initial value is in `[[gData["secs"] ]]`, the `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.  
 
 The `asyn:poll.4000ms="foo"` directive instructs the ASYNergy JavaScript framework to send a request to the server every 4 seconds that calls the controller handler `foo`.  
+
+## Stop or Start from Global JavaScript
+
+You can stop the ASYNergy JavaScript framework from global JavaScript using the `ASYNergy.stop()` method. To restart the framework (polling in this case) use the `ASYNergy.start()` method.  
+
+See chapter [Global JavaScript Events](Global-JavaScript-Events) for more information.  
