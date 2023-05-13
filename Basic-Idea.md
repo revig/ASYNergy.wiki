@@ -7,6 +7,8 @@ The "mutable" element can be any HTML element like a span element, a paragraph, 
 
 `asyn:model` attributes can be added to any element that dispatches an `input` event.  
 
+There are other directives that can trigger an AJAX request like `asyn:click`, `asyn:keydown` and `asyn:submit`. Please see chapter [Actions](Actions) for more information.  
+
 
 ## Example
 
