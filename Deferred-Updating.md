@@ -2,7 +2,7 @@
 
 [The View](#the-view)  
 
-[Calling the Controller handler from Global JavaScript](#...-from-global-javascript)  
+[Calling the Controller Handler from Global JavaScript](#calling-the-controller-handler-from-global-javascript)  
 
 ---
 
