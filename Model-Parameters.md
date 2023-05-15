@@ -46,7 +46,7 @@ command alterNum
 end alterNum
 ```
 
-The `alterNum` handler calls the `rigAsynParams()` function which returns the "model" parameters. The handler checks if the first parameter is "+" or "-". If it is "+" the number enclosed by the tags of the "mutable" element is increased by the value of the second parameter. If the first parameter is "-" the number is decreased. The function `rigAsynElemData("counterData")` returns the current number.  
+The `alterNum` handler calls the `rigAsynParams()` function which returns the "model" parameters. The handler checks if the first parameter is "+" or "-". If it is "+" the number enclosed by the tags of the "mutable" element is increased by the value of the second parameter. If the first parameter is "-" the number is decreased. The function `rigAsynElemData("counterData")` returns the current number. "counterData" is the value of the `asyn:transmit` directive of the "mutable" element.   
 
 
 ## The View

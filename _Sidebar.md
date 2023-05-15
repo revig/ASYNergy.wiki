@@ -16,3 +16,4 @@ ASYNergy USER GUIDE
   - [Event Modifier and LC Functions](Event-Modifier-and-LC-Functions)
   - [Polling for Changes](Polling-for-Changes)
   - [Model Parameters](Model-Parameters)
+  - [Deferred Updating](Deferred-Updating)
