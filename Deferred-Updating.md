@@ -80,4 +80,4 @@ This can drastically cut down on network usage when it's not needed.
 
 ## Calling the Controller handler from Global JavaScript
 
-To call the `query`handler of the revIgniter controller use the `ASYNergy.emit` method, such as `ASYNergy.emit('query')`.  
+To call the `query`handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as `ASYNergy.emit('query')`.  
