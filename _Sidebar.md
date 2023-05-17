@@ -17,3 +17,4 @@ ASYNergy USER GUIDE
   - [Polling for Changes](Polling-for-Changes)
   - [Model Parameters](Model-Parameters)
   - [Deferred Updating](Deferred-Updating)
+  - [Checkboxes](Checkboxes)
