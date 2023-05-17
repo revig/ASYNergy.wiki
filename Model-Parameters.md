@@ -89,4 +89,24 @@ The buttons both have an `asyn:click` directive with the same value but differen
 
 ## Using Parameters from Global JavaScript
 
-To change the number from global JavaScript you can use `ASYNergy.emit` method, e.g.  `ASYNergy.emit('alterNum', '+,5')` or `ASYNergy.emit('alterNum', '-,5')`. Parameters are comma delimited and enclosed as a whole in single quotes. Currently the parameters must match those of the "model" elements.  
+To change the number from global JavaScript you can use `ASYNergy.emit` method, e.g.  
+
+```javascript
+<script>
+
+  ASYNergy.emit('alterNum', '+,5');
+  
+</script>
+```
+
+or  
+
+```javascript
+<script>
+
+  ASYNergy.emit('alterNum', '-,5');
+  
+</script>
+```
+
+Parameters are comma delimited and enclosed as a whole in single quotes. Currently the parameters must match those of the "model" elements.  
