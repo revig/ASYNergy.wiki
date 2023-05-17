@@ -93,11 +93,15 @@ Further above the issue of the identical attribute values was pointed out. Anoth
 
 For this to work, we need to replace the following line of the `name` handler  
 
-`put rigAsynElemData("transmittedInput") into tResponse`  
+```
+put rigAsynElemData("transmittedInput") into tResponse`
+```
 
 with  
 
-`put rigAsynElemData("name") into tResponse`  
+```
+put rigAsynElemData("name") into tResponse`
+```
 
 Regarding the view we need to replace  
 
