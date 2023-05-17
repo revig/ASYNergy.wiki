@@ -102,7 +102,7 @@ end name
 ## Passing Values of Checkboxes or Radio Buttons
 
 
-There is a fourth event parameter. Its argument is a Boolean value used for checkboxes or radio buttons that have the corresponding ASYNergy attribute value.  
+There is a fourth event parameter. Its argument is a boolean value used for checkboxes or radio buttons that have the corresponding ASYNergy attribute value.  
 
 
 ```javascript
