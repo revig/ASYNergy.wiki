@@ -18,3 +18,4 @@ ASYNergy USER GUIDE
   - [Model Parameters](Model-Parameters)
   - [Deferred Updating](Deferred-Updating)
   - [Checkboxes](Checkboxes)
+  - [Dropdown and Select Elements](Dropdown-and-Select-Elements)
