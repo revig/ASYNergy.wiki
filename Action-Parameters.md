@@ -53,14 +53,14 @@ command resetName
 end resetName
 ```
 
-If the click action doesn't pass parameters the `resetName` handler sends "Chico" to the client, otherwise it sends the first parameter of the click action. The second parameter of the "RigAsynRespond" handler defines the "model" to be synced with the "mutable" element.  
+If the click action doesn't pass parameters the `resetName` handler sends "Chico" to the client, otherwise it sends the first parameter of the click action. The second parameter of the "rigAsynRespond" handler defines the "model" to be synced with the "mutable" element, "name" is the value of the `id` attribute of the `<input>` field.  
 
 
 ## The View
 
 The view consists of an `<input>` field, a paragraph with an `<span>` element that has an `asyn:mutable` directive, and a button element with a `asyn:click` directive. Note the suffix of the `asyn:mutable` attribute value. This is the name of the LC function that will be applied to the value of the `<input>` field.  
 
-The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.
+The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.  
 
 ```html
 <!DOCTYPE html>
