@@ -49,7 +49,7 @@ end resetName
 
 ## The View
 
-The form element of this view has an `asyn:submit` directive with a `prevent` modifier.  
+This is almost the same view as in Chapter [Action Parameters](Action-Parameters), except for the form element. The form element of this view `asynFormView.lc` has an `asyn:submit` directive with a `prevent` modifier.  
 
 ```html
 <!DOCTYPE html>
