@@ -22,3 +22,4 @@ ASYNergy USER GUIDE
   - [Dropdown and Select Elements](Dropdown-and-Select-Elements)
   - [Action Parameters](Action-Parameters)
   - [Action Event Modifiers](Action-Event-Modifiers)
+  - [Modify Input while Typing](Modify-Input-while-Typing)
