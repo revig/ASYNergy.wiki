@@ -23,3 +23,4 @@ ASYNergy USER GUIDE
   - [Action Parameters](Action-Parameters)
   - [Action Event Modifiers](Action-Event-Modifiers)
   - [Modify Input while Typing](Modify-Input-while-Typing)
+  - [Multiple Elements with Identical asynmutable Values](Multiple-Elements-with-Identical-asynmutable-Values)
