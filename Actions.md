@@ -53,7 +53,7 @@ Following a few examples of each in HTML:
     <button>Register</button>
 </form>
 ```
-Like the above example using `asyn:submit.prevent` directly at the form opening tag will generate "readonly" properties for all HTML elements inside the form during the requests. Clicking the "Register" button would call the `signup` handler of your revIgniter controller.  
+Like the above example using `asyn:submit.prevent` directly at the form opening tag prevents all form values from being sent to a form-handler as specified by the form's action attribute, if there is any. Instead, clicking the "Register" button would call the `signup` handler of your revIgniter controller.  
 
 ## Passing Action Parameters
 
