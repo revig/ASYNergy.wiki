@@ -150,7 +150,7 @@ To call the `foo` handler of the revIgniter controller from global JavaScript us
 </script>
 ```
 
-To call the `updateAll` handler from global JavaScript use the `ASYNergy.emit` method, such as:
+To call the `updateAll` handler from global JavaScript use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>
