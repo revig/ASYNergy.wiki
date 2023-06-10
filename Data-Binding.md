@@ -54,6 +54,8 @@ If you wish to override this default (or add it to a non-text input), ASYNergy o
 <input asyn:model.debounce.500ms="name" type="text">
 ```
 
+The default debounce is 150ms.  
+
 ## Lazy Updating
 
 By default, ASYNergy sends a request to the server after every input event (or change in some cases). This is usually fine for things like `<select>` elements that don't typically fire rapid updates, however, this is often unnecessary for text fields that update as the user types.  
