@@ -1,2 +1,2 @@
 The examples in this Wiki are kept very simple. More detailed examples can be found in the Tutorials section of the revIgniter User Guide.  
-Please see tutorials <a href="https://revigniter.com/userGuide/tutorials/chat.html">"Simple Chat Application"</a>, "Dynamic Table" and "Registration Form".  
+Please see tutorials <a href="https://revigniter.com/userGuide/tutorials/chat.html">Simple Chat Application</a>, <a href="https://revigniter.com/userGuide/tutorials/asynergy_data_filter.html">ASYNergy Data Filter</a> and <a href="https://revigniter.com/userGuide/tutorials/asynergy_form_validation.html">ASYNergy Form Validation</a>.  
