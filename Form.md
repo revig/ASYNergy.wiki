@@ -6,7 +6,7 @@
 
 ---
 
-In the following, a very simple example will show how to use ASYNergy with forms. The topic of form validation is covered in a tutorial in the revIgniter documentation. Please see chapter <a href="https://revigniter.com/userGuide/tutorials/asynergy_form_validation.html">ASYNergy Form Validation</a> of the revIgniter user guide.  
+In the following, a very simple example will show how to use ASYNergy with forms. The topic of form validation is covered in a tutorial in the revIgniter documentation. Please see chapter [ASYNergy Form Validation](https://revigniter.com/userGuide/tutorials/asynergy_form_validation.html) of the revIgniter user guide.  
 
 ## The Controller
 
