@@ -26,3 +26,4 @@ ASYNergy USER GUIDE
   - [Modify Input while Typing](Modify-Input-while-Typing)
   - [Multiple Elements with Identical asynmutable Values](Multiple-Elements-with-Identical-asynmutable-Values)
   - [Form](Form)
+  - [Pagination](Pagination)
