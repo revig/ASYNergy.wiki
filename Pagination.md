@@ -1,1 +1,1 @@
-A pagination example can be found in chapter [Pagination Library] (https://revigniter.com/userGuide/libraries/pagination.html#ASYNergy) of the revIgniter User Guide.
+A pagination example can be found in chapter [Pagination Library](https://revigniter.com/userGuide/libraries/pagination.html#ASYNergy) of the revIgniter User Guide.
