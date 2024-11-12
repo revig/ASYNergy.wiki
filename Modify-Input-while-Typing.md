@@ -7,7 +7,7 @@
 
 ---
 
-This example shows how user input is modified while typing and how default values can be setusing URI data.  
+This example shows how user input is modified while typing and how default values can be set using URI data.  
 
 ## The Controller
 
