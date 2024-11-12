@@ -27,3 +27,4 @@ ASYNergy USER GUIDE
   - [Multiple Elements with Identical asynmutable Values](Multiple-Elements-with-Identical-asynmutable-Values)
   - [Form](Form)
   - [Pagination](Pagination)
+  - [Sliders](Sliders)
