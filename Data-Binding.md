@@ -42,6 +42,7 @@ Common elements to use `asyn:model` on include:
 | `<input type="text">`     |
 | `<input type="radio">`    |
 | `<input type="checkbox">` |
+| `<input type="range">`    |
 | `<select>`                |
 | `<textarea>`              |
 
