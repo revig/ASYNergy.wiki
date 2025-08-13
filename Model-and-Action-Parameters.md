@@ -19,7 +19,7 @@ You can use parameters to specify which "mutable" elements should be addressed. 
 <button asyn:click="foo('bar','baz')">Update two</button>
 ```
 
-The HTML-code above calls the "foo" handler of your controller:  
+The HTML code above calls the "foo" handler of your controller:  
 
 ```
 command foo
@@ -34,13 +34,13 @@ end foo
 Now the HTML enclosed by tags of "mutable" elements that have an id-attribute value of "bar" or "baz" is subject to change.  
 
 
-To adress "mutable" elements depending on the values of their ASYNergy attribute pass these values as parameters to the fourth parameter of the revIgniter `rigAsynRespond` handler.  
+To address "mutable" elements depending on the values of their ASYNergy attribute, pass these values as parameters to the fourth parameter of the revIgniter `rigAsynRespond` handler.  
 
 ```html
 <button asyn:click="updateAll('foo','test')">Update all</button>
 ```
 
-The HTML-code above calls the "updateAll" handler of your controller:  
+The HTML code above calls the "updateAll" handler of your controller:  
 
 ```
 command updateAll

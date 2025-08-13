@@ -8,7 +8,7 @@ Just append the function name to the attribute value, e.g. `"foo.toUpper"`. The 
 <p>Hello <span asyn:mutable="name.toUpper"></span></p>
 ```
 
-Below is an example that translates a markdown string to XHTML:  
+Below is an example that translates a Markdown string to XHTML:  
 
 
 ```html

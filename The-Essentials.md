@@ -18,11 +18,11 @@ Add the following gData variable before the end body tag in your view file.
 
 `[[gData["asynergyScript"] ]]`  
 
-Actually there is another variable that points to a stylesheet that should be added in the head tag, but the use of this stylesheet is currently not implemented. This will be made up for in a later version.  
+Actually, there is another variable that points to a stylesheet that should be added in the head tag, but the use of this stylesheet is currently not implemented. This will be made up for in a later version.  
 
 `[[gData["asynergyStyles"] ]]`  
 
-In your controller you just need to load the ASYNergy library like:  
+In your controller, you just need to load the ASYNergy library like:  
 
 `rigLoaderLoadLibrary "ASYNergy"`  
 

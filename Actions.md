@@ -10,7 +10,7 @@
 
 ## Introduction
 
-Actions in ASYNergy are used to easily listen to page interactions, and call a handler of your revIgniter controller (re-rendering the affected HTML segment).  
+Actions in ASYNergy are used to easily listen to page interactions and call a handler of your revIgniter controller (re-rendering the affected HTML segment).  
 
 Here's the basic usage. The HTML:   
 
@@ -35,7 +35,7 @@ Here are some common events you may need to listen for:
 |submit |asyn:submit |
 
 
-Following a few examples of each in HTML:  
+Following are a few examples of each in HTML:  
 
 ```html
 <button asyn:click="doSomething">Do Something</button>
@@ -63,7 +63,7 @@ You can pass extra parameters into an ASYNergy action directly in the expression
 <button asyn:click="resetName('Jane','John')">Reset Name</button>
 ```
 
-In revIgniter these parameters can be accessed using the `rigAsynParams()` function which returns an array like:  
+In revIgniter, these parameters can be accessed using the `rigAsynParams()` function, which returns an array like:  
 
 `put rigAsynParams() into tParamsA`  
 
@@ -80,7 +80,7 @@ Like you saw in the keydown example, ASYNergy directives sometimes offer "modifi
 
 To listen for specific keys on keydown events, you can pass the name of the key as a modifier. You can directly use any valid key names exposed via [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values) as modifiers by converting them to kebab-case.  
 
-Following a list of some common keys you may need:  
+Following is a list of some common keys you may need:  
 
 |Native Browser Event|ASYNergy Modifier|
 |:-------------------|:----------------|

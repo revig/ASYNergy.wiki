@@ -5,7 +5,7 @@ ASYNergy provides an `asyn:transmit` directive that allows the values of any ele
 <input type="checkbox" value="loud" asyn:transmit="loudCB" />
 ```
 
-The `rigAsynElemData()` function of the revIgniter ASYNergy library returns the `value`, `innerText`, `innerHtml` etc. of elements that have an `asyn:model` directive, as well as elements that have an `asyn:transmit` directive.  
+The `rigAsynElemData()` function of the revIgniter ASYNergy library returns the `value`, `innerText`, `innerHtml`, etc., of elements that have an `asyn:model` directive, as well as elements that have an `asyn:transmit` directive.  
 
 
 ```

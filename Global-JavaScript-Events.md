@@ -54,7 +54,7 @@ This assumes that there is an element with an ASYNergy attribute with the same p
 <button asyn:click="foo('bar','baz')">Update me</button>
 ```
 
-On the revIgniter side the ASYNergy library function `rigAsynParams()` returns these parameters as array.  
+On the revIgniter side, the ASYNergy library function `rigAsynParams()` returns these parameters as an array.  
 
 ```
 command foo
@@ -113,7 +113,7 @@ There is a fourth event parameter. Its argument is a boolean value used for chec
 </script>
 ```	
 
-To identify a specific radio button use "model" parameters:  
+To identify a specific radio button, use "model" parameters:  
 
 ```html
 <input type="radio" name="myRadio" value="1" asyn:model="radio('radioA')"  checked="checked" />

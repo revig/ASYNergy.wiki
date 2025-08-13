@@ -59,7 +59,7 @@ The default debounce is 150ms.
 
 ## Lazy Updating
 
-By default, ASYNergy sends a request to the server after every input event (or change in some cases). This is usually fine for things like `<select>` elements that don't typically fire rapid updates, however, this is often unnecessary for text fields that update as the user types.  
+By default, ASYNergy sends a request to the server after every input event (or change in some cases). This is usually fine for things like `<select>` elements that don't typically fire rapid updates; however, this is often unnecessary for text fields that update as the user types.  
 
 In those cases, use the lazy directive modifier to listen for the native change event.  
 
@@ -71,7 +71,7 @@ Now, the related "mutable" element will only be updated when the user clicks awa
 
 ## Updating on Blur
 
-To send a request when an input "model" element has lost focus add the "blur" modifier:  
+To send a request when an input "model" element has lost focus, add the "blur" modifier:  
 
 ```html
 <input type="text" name="email" asyn:model.blur="email">
@@ -90,13 +90,13 @@ For example, given the following markup:
 
 As the user types into the `<input>` field, no network requests will be sent. Even if the user clicks away from the input field and onto other fields on the page, no requests will be sent.  
 
-When the user presses "Search", ASYNergy will send ONE network request that contains both the new "query" state, AND the revIgniter handler "search" to be called.  
+When the user presses "Search", ASYNergy will send ONE network request that contains both the new "query" state AND the revIgniter handler "search" to be called.  
 
 This can drastically cut down on network usage when it's not needed.  
 
 ## Deferred Updating Using Multiple Models
 
-If there are multiple deferred "models" you must add an identifier `.<myIdentifier>` to the ASYNergy attribute value:  
+If there are multiple deferred "models", you must add an identifier `.<myIdentifier>` to the ASYNergy attribute value:  
 
 
 ```html
@@ -105,7 +105,7 @@ If there are multiple deferred "models" you must add an identifier `.<myIdentifi
 <button asyn:click="query">Search</button>
 ```
 
-In your revIgniter controller use the identifier enclosed in double curly braces as response data:  
+In your revIgniter controller, use the identifier enclosed in double curly braces as response data:  
 
 
 ```
