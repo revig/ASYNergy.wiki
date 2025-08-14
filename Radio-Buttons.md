@@ -39,7 +39,7 @@ end radio
 
 ## The View
 
-The view contains three radio buttons, a `<span>` element with an `asyn:mutable` directive and the `gData` variable `[[gData["asynergyScript"] ]]` that is used to load the ASNYergy JavaScript framework.  
+The view contains three radio buttons, a `<span>` element with an `asyn:mutable` directive, and the `gData` variable `[[gData["asynergyScript"] ]]` that is used to load the ASYNergy JavaScript framework.  
 
 ```html
 <!DOCTYPE html>
@@ -64,7 +64,7 @@ When the user clicks on one of the radio buttons, a request is sent to the serve
 
 ## Calling the Controller Handler from Global JavaScript
 
-To call the `radio` handler from global JavaScript, the `asyn:model` attributes of the radio buttons must have different paramaters like `radioA`, `radioB`, etc. So, the HTML code of the radio buttons should look like:  
+To call the `radio` handler from global JavaScript, the `asyn:model` attributes of the radio buttons must have different parameters like `radioA`, `radioB`, etc. So, the HTML code of the radio buttons should look like:  
 
 ```html
 <input type="radio" name="myRadio" value="1" asyn:model="radio('radioA')"  checked="checked" />

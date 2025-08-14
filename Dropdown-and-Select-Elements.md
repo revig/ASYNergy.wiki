@@ -63,12 +63,12 @@ command greeting
 end greeting
 ```
 
-The `name` handler returns the text entered in the `<input>` field as response. The `greeting` handler processes the value of the dropdown / select element, which is an array in the case of a select element, and a string in the case of a dropdown element. This handler sends one or more comma delimited strings to the client.  
+The `name` handler returns the text entered in the `<input>` field as a response. The `greeting` handler processes the value of the dropdown / select element, which is an array in the case of a select element, and a string in the case of a dropdown element. This handler sends one or more comma delimited strings to the client.  
 
 
 ## The View
 
-The view includes an `<input>` field, a select element and a paragraph with two `<span>` elements that have an `asyn:mutable` directive.  
+The view includes an `<input>` field, a select element, and a paragraph with two `<span>` elements that have an `asyn:mutable` directive.  
 
 The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.  
 
@@ -109,7 +109,7 @@ As the user types into the `<input>` field, requests are sent to the server call
 
 ## Dropdown Version
 
-Just remove the `multiple` attribute from the `select` element to turn the select element into a dropdown element. The code still works without anny further modifications.  
+Just remove the `multiple` attribute from the `select` element to turn the select element into a dropdown element. The code still works without any further modifications.  
 
 
 ## Calling the Controller Handlers from Global JavaScript
@@ -124,7 +124,7 @@ To call the `name` handler of the revIgniter controller from global JavaScript u
 </script>
 ```
 
-The argument of the third event parameter is the value that will be added to the payload of the request as "model" value.  
+The argument of the third event parameter is the value that will be added to the payload of the request as a "model" value.  
 
 To call the `greeting` handler from global JavaScript use the `ASYNergy.emit` method, such as:  
 
@@ -137,4 +137,4 @@ To call the `greeting` handler from global JavaScript use the `ASYNergy.emit` me
 </script>
 ```
 
-In this case the third event parameter is a comma delimited list of select element values that will be converted into an array once processed by the revIgniter ASYNergy library.
+In this case, the third event parameter is a comma delimited list of select element values that will be converted into an array once processed by the revIgniter ASYNergy library.

@@ -103,7 +103,7 @@ The second slider is used to change the letter spacing of the test string by sen
 
 ## Calling the Controller Handlers from Global JavaScript
 
-To call the `slider` handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `slider` handler of the revIgniter controller from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>
@@ -113,9 +113,9 @@ To call the `slider` handler of the revIgniter controller from global JavaScript
 </script>
 ```
 
-Adapted from the example above you need to include the two parameters as a comma delimited list as the second argument. The third argument specifies the slider value.  
+Adapted from the example above, you need to include the two parameters as a comma-delimited list as the second argument. The third argument specifies the slider value.  
 
-To call the `spacingSlider ` handler from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `spacingSlider ` handler from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 
 ```javascript

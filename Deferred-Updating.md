@@ -6,7 +6,7 @@
 
 ---
 
-In cases where updates don't need to happen live you can use the `.defer` modifier that batches data updates with the next network request as shown in the following example.  
+In cases where updates don't need to happen live, you can use the `.defer` modifier that batches data updates with the next network request, as shown in the following example.  
 
 ## The Controller
 
@@ -37,7 +37,7 @@ end query
 
 ## The View
 
-The view includes two `<input>` fields using the `.defer` modifier, a button and a paragraph with an `asyn:mutable` directive.  
+The view includes two `<input>` fields using the `.defer` modifier, a button, and a paragraph with an `asyn:mutable` directive.  
 
 **Note:** You need to add names to the values of defer directives like `asyn:model.defer=<handler>.<name>`.  
 
@@ -73,14 +73,14 @@ The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy
 ```
 As the user types into the `<input>` field, no network requests will be sent. Even if the user clicks away from the input field, no requests will be sent.  
 
-When the user presses "Search", ASYNergy will send ONE network request containing the text values of both `<input>` fields, and calls the `query` controller handler.  
+When the user presses "Search", ASYNergy will send ONE network request containing the text values of both `<input>` fields and calls the `query` controller handler.  
 
 This can drastically cut down on network usage when it's not needed.
 
 
 ## Calling the Controller handler from Global JavaScript
 
-To call the `query` handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `query` handler of the revIgniter controller from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>

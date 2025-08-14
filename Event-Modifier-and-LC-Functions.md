@@ -38,12 +38,12 @@ command name
 end name
 ```
 
-As we are dealing with ASYNergy we need to load the ASYNergy library calling `rigLoaderLoadLibrary "ASYNergy"`.  
-There is one additional handler `name` that sends the value of a "model" with attribute value "name" as response to the client.  
+As we are dealing with ASYNergy, we need to load the ASYNergy library calling `rigLoaderLoadLibrary "ASYNergy"`.  
+There is one additional handler `name` that sends the value of a "model" with attribute value "name" as a response to the client.  
 
 ## The View
   
-Here is the corresponding view, it's name is `asynBindingView.lc`.  
+Here is the corresponding view; it's name is `asynBindingView.lc`.  
 
 ```html
 <!DOCTYPE html>
@@ -71,14 +71,14 @@ Here is the corresponding view, it's name is `asynBindingView.lc`.
 </html>
 ```
 
-There is one input field with an `asyn:model` directive and there is the corresponding element with an `asyn:mutable` diective. Please note that the attribute values are identical. Furthermore there is a `gData` variable `[[gData["asynergyScript"] ]]` that inserts the ASYNergy JavaScript code.  
+There is one input field with an `asyn:model` directive, and there is the corresponding element with an `asyn:mutable` directive. Please note that the attribute values are identical. Furthermore, there is a `gData` variable `[[gData["asynergyScript"] ]]` that inserts the ASYNergy JavaScript code.  
   
-Now visit your site using a URL similar to this: `mySite.com/index.lc/asynBinding` or use `mySite.com/asynBinding` provided that you removed `index.lc` by using a `.htaccess` file.  
-Type something like "Jane" in the input field. You'll notice that with every keystroke the content of the "mutable" (div) element is updated and synchronized with the input field.  
+Now visit your site using a URL similar to this: `mySite.com/index.lc/asynBinding` or use `mySite.com/asynBinding`, provided that you removed `index.lc` by using a `.htaccess` file.  
+Type something like "Jane" in the input field. You'll notice that with every keystroke, the content of the "mutable" (div) element is updated and synchronized with the input field.  
   
 ## Using an Event Modifier
   
-Let's say we want the "mutable" element's contents only be synchronized when the user hits `Enter` in the input field. So, we replace the `asyn:model` directive with an `asyn:keydown` directive and add an `.enter` modifier like `asyn:keydown.enter="name"`.  
+Let's say we want the "mutable" element's contents only to be synchronized when the user hits `Enter` in the input field. So, we replace the `asyn:model` directive with an `asyn:keydown` directive and add an `.enter` modifier like `asyn:keydown.enter="name"`.  
 
 ```html
 <!DOCTYPE html>
@@ -106,7 +106,7 @@ Let's say we want the "mutable" element's contents only be synchronized when the
 </html>
 ```
 
-Now when you type something in the input field, nothing happens. Only when you press the `Enter` key the content of the "mutable" element is updated.  
+Now when you type something in the input field, nothing happens. Only when you press the `Enter` key does the content of the "mutable" element get updated.  
   
 ## Call a LiveCode Function to Modify the User Input
   
@@ -158,7 +158,7 @@ The revIgniter ASYNergy library currently supports 112 LiveCode functions that c
 
 ## Fire the Event from Global JavaScript
 
-To send a request using a global JavaScript event use the `ASYNergy.event` method like:  
+To send a request using a global JavaScript event, use the `ASYNergy.event` method like:  
 
 ```javascript
 <script>

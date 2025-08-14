@@ -48,14 +48,14 @@ command name
 end name
 ```
 
-The `name` handler gets the value of the `<input>` field using the `rigAsynElemData()` function and adds an exclamation mark to the text entered in the `<input>` field, depending on whether the checkbox is checked or not. If the checkbox is checked its value is "loud", if not, the value is false.  
+The `name` handler gets the value of the `<input>` field using the `rigAsynElemData()` function and adds an exclamation mark to the text entered in the `<input>` field, depending on whether the checkbox is checked or not. If the checkbox is checked, its value is "loud"; if not, the value is false.  
 
-Here we use the `asyn:transmit` directive, instead of the `asyn:model` directive, to retreive the values of the `<input>` field and the checkbox, since their `asyn:model` attribute values are necessarily identical, making it difficult to distinguish these two elements, so we switch to the respective `asyn:transmit` directive.  
+Here we use the `asyn:transmit` directive, instead of the `asyn:model` directive, to retrieve the values of the `<input>` field and the checkbox, since their `asyn:model` attribute values are necessarily identical, making it difficult to distinguish these two elements, so we switch to the respective `asyn:transmit` directive.  
 
 
 ## The View
 
-The view includes an `<input>` field, a checkbox and a paragraph with a `<span>` element that has an `asyn:mutable` directive.  
+The view includes an `<input>` field, a checkbox, and a paragraph with a `<span>` element that has an `asyn:mutable` directive.  
 
 The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.  
 
@@ -89,7 +89,7 @@ As the user types into the `<input>` field, requests are sent to the server call
 
 ## One Variant
 
-Further above the issue of the identical attribute values was pointed out. Another way to work around this issue, assuming a checkbox is involved, is to add an `asyn:transmit` directive to the "mutable" element. This way the `asyn:transmit` directive of the `<input>` element is not needed. The value of the `asyn:transmit` attribute of the "mutable" element is arbitrary. Then the `name` handler should use the value of the `asyn:model` attribute as parameter for the `rigAsynElemData()` function to get the value of the `<input>` element.  
+Further above, the issue of the identical attribute values was pointed out. Another way to work around this issue, assuming a checkbox is involved, is to add an `asyn:transmit` directive to the "mutable" element. This way, the `asyn:transmit` directive of the `<input>` element is not needed. The value of the `asyn:transmit` attribute of the "mutable" element is arbitrary. Then the `name` handler should use the value of the `asyn:model` attribute as a parameter for the `rigAsynElemData()` function to get the value of the `<input>` element.  
 
 For this to work, we need to replace the following line of the `name` handler  
 
@@ -130,7 +130,7 @@ with
 
 ## Calling the Controller Handler from Global JavaScript
 
-To call the `name` handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `name` handler of the revIgniter controller from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>
@@ -140,6 +140,6 @@ To call the `name` handler of the revIgniter controller from global JavaScript u
 </script>
 ```
 
-The argument of the third event parameter is the value that will be added to the payload of the request as "model" value.  
+The argument of the third event parameter is the value that will be added to the payload of the request as a "model" value.  
 
 The argument of the fourth event parameter is a boolean value used for checkboxes or radio buttons that have the corresponding ASYNergy attribute value.  

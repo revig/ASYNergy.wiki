@@ -106,13 +106,13 @@ Now suppose we want to update two specific "mutable" elements at the same time. 
   </div>
 ```
 
-The value of the `asyn:click` atribute of this button has two parameters "bar" and "baz".  
+The value of the `asyn:click` attribute of this button has two parameters "bar" and "baz".  
 Now when the user clicks on this button, the "mutable" elements with ID "bar" and "baz" are updated.  
 
 
 ## Update all Mutable Elements
 
-To show how to update all "mutable" elements simultaneously, even if their àsyn:mutable` attributes have different values, add the following code to the controller:  
+To show how to update all "mutable" elements simultaneously, even if their `asyn:mutable` attributes have different values, add the following code to the controller:  
 
 ```
 command updateAll
@@ -134,13 +134,13 @@ We need one more button, so add the following HTML code to the view right before
   </div>
 ```
 
-The value of the `asyn:click` attribute of the "Update all" button includes two parameters "foo" and "test". These correspond to the values of the `asyn:mutable` attribute of all "mutable" elements on the page.  
+The value of the `asyn:click` attribute of the "Update all" button includes two parameters, "foo" and "test". These correspond to the values of the `asyn:mutable` attribute of all "mutable" elements on the page.  
 
-When the user clicks on the "Update all" button all "mutable" elements are updated.  
+When the user clicks on the "Update all" button, all "mutable" elements are updated.  
 
 ## Calling Controller Handlers from Global JavaScript
 
-To call the `foo` handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as:
+To call the `foo` handler of the revIgniter controller from global JavaScript, use the `ASYNergy.emit` method, such as:
 
 ```javascript
 <script>
@@ -150,7 +150,7 @@ To call the `foo` handler of the revIgniter controller from global JavaScript us
 </script>
 ```
 
-To call the `updateAll` handler from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `updateAll` handler from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>

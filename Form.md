@@ -10,7 +10,7 @@ In the following, a very simple example will show how to use ASYNergy with forms
 
 ## The Controller
 
-The controller `asynForm.lc` loads the ASYNergy library and the `asynFormView.lc` view. It contains a handler named `formTest` that determines the values of the respective form elelements and sends these values to the client.  
+The controller `asynForm.lc` loads the ASYNergy library and the `asynFormView.lc` view. It contains a handler named `formTest` that determines the values of the respective form elements and sends these values to the client.  
 
 
 ```
@@ -46,8 +46,8 @@ The `rigAsynElemData()` function returns the value of the respective form elemen
 
 ## The View
 
-The view contains a form with a `<textarea>` element, a checkbox, radio buttons and a select element. A `<span>` element with an `asyn:mutable` attribute encloses the response data.  
-The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASNYergy JavaScript framework.
+The view contains a form with a `<textarea>` element, a checkbox, radio buttons, and a select element. A `<span>` element with an `asyn:mutable` attribute encloses the response data.  
+The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.
 
 ```html
 <!DOCTYPE html>
@@ -89,7 +89,7 @@ The `asyn:submit.prevent` directive at the form opening tag prevents all form va
 
 ## Calling the Controller Handler from Global JavaScript
 
-To call the `formTest` handler from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `formTest` handler from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>

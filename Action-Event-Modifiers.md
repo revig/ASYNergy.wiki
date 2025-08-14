@@ -8,7 +8,7 @@
 ---
 
 
-This example showing the use of an event modifier has almost the same setup as outlined in chapter [Action Parameters](Action-Parameters). The difference is that the "Reset Name" button is part of a form.
+This example showing the use of an event modifier has almost the same setup as outlined in Chapter [Action Parameters](Action-Parameters). The difference is that the "Reset Name" button is part of a form.
 
 ## The Controller
 
@@ -49,7 +49,7 @@ end resetName
 
 ## The View
 
-This is almost the same view as in Chapter [Action Parameters](Action-Parameters), except for the form element. The form element of this view `asynFormView.lc` has an `asyn:submit` directive with a `prevent` modifier.  
+This is almost the same view as in Chapter [Action Parameters](Action-Parameters), except for the form element. The form element of this view, `asynFormView.lc`, has an `asyn:submit` directive with a `prevent` modifier.  
 
 ```html
 <!DOCTYPE html>
@@ -86,7 +86,7 @@ The `prevent` modifier blocks the default click handling, so that the form actio
 
 ## Calling the Controller Handler from Global JavaScript
 
-To call the `resetName` handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `resetName` handler of the revIgniter controller from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>

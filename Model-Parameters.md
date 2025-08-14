@@ -10,7 +10,7 @@ Suppose we want to increase or decrease a number displayed on the page using but
 
 ## The Controller
 
-The controller `asynIncDec.lc` loads the ASYNergy library, sets the initial number and loads the `asynIncDecView.lc` view. Of course the controller includes the handler (`alterNum` in this case) that is called by the ASYNergy AJAX request.  
+The controller `asynIncDec.lc` loads the ASYNergy library, sets the initial number, and loads the `asynIncDecView.lc` view. Of course, the controller includes the handler (`alterNum` in this case) that is called by the ASYNergy AJAX request.  
 
 ```
 <?lc
@@ -46,7 +46,7 @@ command alterNum
 end alterNum
 ```
 
-The `alterNum` handler calls the `rigAsynParams()` function which returns the "model" parameters. The handler checks if the first parameter is "+" or "-". If it is "+" the number enclosed by the tags of the "mutable" element is increased by the value of the second parameter. If the first parameter is "-" the number is decreased. The function `rigAsynElemData("counterData")` returns the current number. "counterData" is the value of the `asyn:transmit` directive of the "mutable" element.   
+The `alterNum` handler calls the `rigAsynParams()` function, which returns the "model" parameters. The handler checks if the first parameter is "+" or "-". If it is "+", the number enclosed by the tags of the "mutable" element is increased by the value of the second parameter. If the first parameter is "-" the number is decreased. The function `rigAsynElemData("counterData")` returns the current number. "counterData" is the value of the `asyn:transmit` directive of the "mutable" element.   
 
 
 ## The View
@@ -82,14 +82,14 @@ The view `asynIncDecView.lc` includes two buttons and a paragraph for the number
 </html>
 ```
 
-The buttons both have an `asyn:click` directive with the same value but different parameters. To add parameters to the directive, use comma delimited, single quoted strings enclosed in parenthesis like `<directive>="<value>('param1','param2',...)"`. The "mutable" element has an additional directive: `asyn:transmit="counterData"`. This makes sure that the number is added to the payload on each request.  
+The buttons both have an `asyn:click` directive with the same value but different parameters. To add parameters to the directive, use comma-delimited, single-quoted strings enclosed in parentheses like `<directive>="<value>('param1','param2',...)"`. The "mutable" element has an additional directive: `asyn:transmit="counterData"`. This makes sure that the number is added to the payload on each request.  
 
-**Note:** In this example the inner HTML or content of the "mutable" element is updated even though the attribute value of the "mutable" element does not match any of the "model" attribute values. This works because there is only one "mutable" element. If there were more, you would have to address certain "mutable" elements using additional "model" parameters. Please see chapter [Model and Action Parameters](Model-and-Action-Parameters) for more information.  
+**Note:** In this example, the inner HTML or content of the "mutable" element is updated even though the attribute value of the "mutable" element does not match any of the "model" attribute values. This works because there is only one "mutable" element. If there were more, you would have to address certain "mutable" elements using additional "model" parameters. Please see chapter [Model and Action Parameters](Model-and-Action-Parameters) for more information.  
 
 
 ## Using Parameters from Global JavaScript
 
-To change the number from global JavaScript you can use `ASYNergy.emit` method, e.g.  
+To change the number from global JavaScript, you can use `ASYNergy.emit` method, e.g.  
 
 ```javascript
 <script>
@@ -109,4 +109,4 @@ or
 </script>
 ```
 
-Parameters are comma delimited and enclosed as a whole in single quotes. Currently the parameters must match those of the "model" elements.  
+Parameters are comma-delimited and enclosed as a whole in single quotes. Currently, the parameters must match those of the "model" elements.  

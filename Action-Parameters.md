@@ -53,12 +53,12 @@ command resetName
 end resetName
 ```
 
-If the click action doesn't pass parameters the `resetName` handler sends "Chico" to the client, otherwise it sends the first parameter of the click action. The second parameter of the "rigAsynRespond" handler defines the "model" to be synced with the "mutable" element, "name" is the value of the `id` attribute of the `<input>` field.  
+If the click action doesn't pass parameters, the `resetName` handler sends "Chico" to the client; otherwise, it sends the first parameter of the click action. The second parameter of the "rigAsynRespond" handler defines the "model" to be synced with the "mutable" element; "name" is the value of the `id` attribute of the `<input>` field.  
 
 
 ## The View
 
-The view consists of an `<input>` field, a paragraph with an `<span>` element that has an `asyn:mutable` directive, and a button element with a `asyn:click` directive. Note the suffix of the `asyn:mutable` attribute value. This is the name of the LC function that will be applied to the value of the `<input>` field.  
+The view consists of an `<input>` field, a paragraph with an `<span>` element that has an `asyn:mutable` directive, and a button element with an `asyn:click` directive. Note the suffix of the `asyn:mutable` attribute value. This is the name of the LC function that will be applied to the value of the `<input>` field.  
 
 The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy JavaScript framework.  
 
@@ -86,7 +86,7 @@ The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy
 </html>
 ```
 
-As the user clicks on the button a request is sent to the server calling the `resetName` handler. Since the `asyn:click` directive of the button has no parameters, the handler returns "Chico".  
+As the user clicks on the button, a request is sent to the server calling the `resetName` handler. Since the `asyn:click` directive of the button has no parameters, the handler returns "Chico".  
 
 ## Adding Parameters
 
@@ -102,7 +102,7 @@ with
 <button asyn:click="resetName('Bingo')">Reset Name</button>
 ```
 
-Now, when the user clicks on the button the `resetName` handler applies the LC function `toUpper()` using the `rigAsynParams()` function to the parameter and returns the directive parameter "Bingo" in uppercase letters. The value of the `<input>` element and the content of the "mutable" element is replaced.  
+Now, when the user clicks on the button, the `resetName` handler applies the LC function `toUpper()` using the `rigAsynParams()` function to the parameter and returns the directive parameter "Bingo" in uppercase letters. The value of the `<input>` element and the content of the "mutable" element are replaced.  
 
 ## Syncing Multiple Models
 
@@ -148,14 +148,14 @@ command resetName
   rigAsynRespond tParamsA[1], tModelIDsA
 end resetName
 ```
-The LC `difference` handler helps us to extract an array of `id` attribute values which is used as second parameter of the `rigAsynRespond` handler. This parameter defines all the "model" elements to be synced with the "mutable" element.  
+The LC `difference` handler helps us to extract an array of `id` attribute values, which is used as the second parameter of the `rigAsynRespond` handler. This parameter defines all the "model" elements to be synced with the "mutable" element.  
 
 When the user clicks onto the button, the value of the two `<input>` elements and the content of the "mutable" element are replaced.  
 
 
 ## Calling the Controller Handler from Global JavaScript
 
-To call the `resetName` handler from global JavaScript use the `ASYNergy.emit` method, such as:  
+To call the `resetName` handler from global JavaScript, use the `ASYNergy.emit` method, such as:  
 
 ```javascript
 <script>

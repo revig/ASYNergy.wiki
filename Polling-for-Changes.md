@@ -9,7 +9,7 @@
 
 This example shows how to automatically send requests to the server at an arbitrary time interval.  
 
-In this case ASYNergy sends a request to the server every 4 seconds. The seconds (since January 1, 1970) are displayed in response.  
+In this case, ASYNergy sends a request to the server every 4 seconds. The seconds (since January 1, 1970) are displayed in response.  
 
 ## The Controller
 
@@ -40,7 +40,7 @@ command foo
 end foo
 ```
 
-The controller doesn' do much. It just loads the ASYNergy library, stores an initial value (the secs) in a `gData` variable and loads the view file `asynPollingView.lc`.  When there is a request that calls the `foo` handler, the controller responds with the current number of seconds.  
+The controller doesn't do much. It just loads the ASYNergy library, stores an initial value (the secs) in a `gData` variable, and loads the view file `asynPollingView.lc`.  When there is a request that calls the `foo` handler, the controller responds with the current number of seconds.  
 
 ## The View
 
@@ -72,6 +72,6 @@ The `asyn:poll.4000ms="foo"` directive instructs the ASYNergy JavaScript framewo
 
 ## Stop or Start from Global JavaScript
 
-You can stop the ASYNergy JavaScript framework from global JavaScript using the `ASYNergy.stop()` method. To restart the framework (polling in this case) use the `ASYNergy.start()` method.  
+You can stop the ASYNergy JavaScript framework from global JavaScript using the `ASYNergy.stop()` method. To restart the framework (polling in this case), use the `ASYNergy.start()` method.  
 
 See chapter [Global JavaScript Events](Global-JavaScript-Events) for more information.  

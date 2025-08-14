@@ -77,12 +77,12 @@ The `gData` variable `[[gData["asynergyScript"] ]]` is used to load the ASYNergy
   </body>
 </html>
 ```
-When the user types in the `<input>` field its text is set to all uppercase letters and the content of the "mutable" element is updated.  
+When the user types in the `<input>` field, its text is set to all uppercase letters and the content of the "mutable" element is updated.  
 
 
 ## Calling the Controller Handler from Global JavaScript
 
-To call the `name` handler of the revIgniter controller from global JavaScript use the `ASYNergy.emit` method, such as:
+To call the `name` handler of the revIgniter controller from global JavaScript, use the `ASYNergy.emit` method, such as:
 
 ```javascript
 <script>
